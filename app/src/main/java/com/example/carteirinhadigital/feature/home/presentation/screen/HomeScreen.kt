@@ -31,7 +31,7 @@ fun HomeScreen(
                 title = {
                     Column {
                         Text(
-                            "Olá, Igor!",
+                            "Olá, Erik Takeyama",
                             style = MaterialTheme.typography.titleLarge,
                             fontWeight = FontWeight.Bold
                         )

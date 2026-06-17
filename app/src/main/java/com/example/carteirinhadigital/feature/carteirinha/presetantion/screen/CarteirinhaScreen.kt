@@ -114,7 +114,7 @@ fun CarteirinhaScreen(
                         contentAlignment = Alignment.Center
                     ) {
                         QrCode(
-                            conteudo = "ID_ESTUDANTE_IGOR_NARCIZO_2026",
+                            conteudo = "ID_ESTUDANTE_ERIK_TAKEYAMA_2026",
                             modifier = Modifier.fillMaxSize()
                         )
                     }
@@ -122,7 +122,7 @@ fun CarteirinhaScreen(
                     Spacer(modifier = Modifier.height(24.dp))
 
                     Text(
-                        text = "RA: 110337352",
+                        text = "RA: 0110405655",
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.primary
